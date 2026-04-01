@@ -1,0 +1,17 @@
+{
+  "name": "super-designer",
+  "owner": {
+    "name": "Play New",
+    "url": "https://github.com/Play-New"
+  },
+  "plugins": [
+    {
+      "name": "super-designer",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Play-New/super-designer.git"
+      },
+      "description": "Adversarial design tool. Pressure-tests project decisions before they become expensive."
+    }
+  ]
+}

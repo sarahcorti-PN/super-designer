@@ -1,0 +1,13 @@
+{
+  "name": "super-designer",
+  "version": "2026.4.1.0001",
+  "description": "Adversarial design tool for Claude Code. Pressure-tests project decisions through strategic interrogation, autonomous research, and rhetorical integrity.",
+  "author": {
+    "name": "Play New",
+    "url": "https://github.com/Play-New"
+  },
+  "repository": "https://github.com/Play-New/super-designer",
+  "homepage": "https://github.com/Play-New/super-designer#readme",
+  "license": "MIT",
+  "keywords": ["design", "critique", "provoke", "eiid", "strategy", "experience", "adversarial", "research"]
+}
